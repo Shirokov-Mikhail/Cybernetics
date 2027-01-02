@@ -21,3 +21,7 @@ Translators:
 Sound Design: 
 
     Tar - All non-vanilla sounds (Surgery chamber, surgey table, Smasher sounds, and pigstrom grunts) 
+
+## License
+
+This addon is distributed under the **GNU General Public License v3.0**. See [LICENSE](LICENSE) for details.
